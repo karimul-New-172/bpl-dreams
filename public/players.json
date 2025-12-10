@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "player_img": "https://i.ibb.co.com/QvPJ3gzB/najmul-hossain-shanto.avif",
+    "player_name": "Najmul Hossain Shanto",
+    "player_country": "Bangladesh",
+    "playing_role": "Batter",
+    "rating": 8.4,
+    "batting_style": "Left-Hand Bat",
+    "bowling_style": "Right-Arm Off-Break",
+    "price": "$88,500 USD"
+  },
+  {
+    "id": 2,
+    "player_img": "https://i.ibb.co.com/5hpVVW03/dm-230804-COM-CRI-Analysis-Alex-Hales-legacy-T20-World-Cup-winner-or-off-field-antics-20230804-GLOBA.webp",
+    "player_name": "Alex Hales",
+    "player_country": "England",
+    "playing_role": "Batter",
+    "rating": 9.2,
+    "batting_style": "Right-Hand Bat",
+    "bowling_style": "N/A (Non-Bowler)",
+    "price": "$95,200 USD"
+  },
+  {
+    "id": 3,
+    "player_img": "https://i.ibb.co.com/Qv4gC1CW/taskin-ahmed.jpg",
+    "player_name": "Taskin Ahmed",
+    "player_country": "Bangladesh",
+    "playing_role": "Bowler",
+    "rating": 8.9,
+    "batting_style": "Left-Hand Bat",
+    "bowling_style": "Right-Arm Fast",
+    "price": "$71,800 USD"
+  },
+  {
+    "id": 4,
+    "player_img": "https://i.ibb.co.com/RkG6wMtV/mehidy-hasan-miraz.jpg",
+    "player_name": "Mehidy Hasan Miraz",
+    "player_country": "Bangladesh",
+    "playing_role": "All-Rounder",
+    "rating": 8.1,
+    "batting_style": "Right-Hand Bat",
+    "bowling_style": "Right-Arm Off-Break",
+    "price": "$62,400 USD"
+  },
+  {
+    "id": 5,
+    "player_img": "https://i.ibb.co.com/0yGNpW7C/kusal-mendis-out-of-third-odi-against-new-zealand.webp",
+    "player_name": "Kusal Mendis",
+    "player_country": "Sri Lanka",
+    "playing_role": "Wicketkeeper-Batter",
+    "rating": 7.6,
+    "batting_style": "Right-Hand Bat",
+    "bowling_style": "N/A (Non-Bowler)",
+    "price": "$51,300 USD"
+  },
+  {
+    "id": 6,
+    "player_img": "https://i.ibb.co.com/938Fp50k/mohammad-naim-sheikh.jpg",
+    "player_name": "Mohammad Naim",
+    "player_country": "Bangladesh",
+    "playing_role": "Batter",
+    "rating": 7.3,
+    "batting_style": "Left-Hand Bat",
+    "bowling_style": "N/A (Non-Bowler)",
+    "price": "$43,100 USD"
+  },
+  {
+    "id": 7,
+    "player_img": "https://i.ibb.co.com/SD0RH70R/mohammad-amir.jpg",
+    "player_name": "Mohammad Amir",
+    "player_country": "Pakistan",
+    "playing_role": "Bowler",
+    "rating": 9.0,
+    "batting_style": "Left-Hand Bat",
+    "bowling_style": "Left-Arm Fast-Medium",
+    "price": "$78,900 USD"
+  },
+  {
+    "id": 8,
+    "player_img": "https://i.ibb.co.com/FbzXVLrn/soumya-sarkar.jpg",
+    "player_name": "Soumya Sarkar",
+    "player_country": "Bangladesh",
+    "playing_role": "All-Rounder",
+    "rating": 6.9,
+    "batting_style": "Left-Hand Bat",
+    "bowling_style": "Right-Arm Medium-Fast",
+    "price": "$40,600 USD"
+  },
+  {
+    "id": 9,
+    "player_img": "https://i.ibb.co.com/GfywXPgn/litton-das.webp",
+    "player_name": "Litton Das",
+    "player_country": "Bangladesh",
+    "playing_role": "Wicketkeeper-Batter",
+    "rating": 9.4,
+    "batting_style": "Right-Hand Bat",
+    "bowling_style": "N/A (Non-Bowler)",
+    "price": "$84,700 USD"
+  },
+  {
+    "id": 10,
+    "player_img": "https://i.ibb.co.com/fPsfQ61/tanzid-hanan-tamim.jpg",
+    "player_name": "Tanzid Hasan Tamim",
+    "player_country": "Bangladesh",
+    "playing_role": "Batter",
+    "rating": 7.1,
+    "batting_style": "Left-Hand Bat",
+    "bowling_style": "N/A (Non-Bowler)",
+    "price": "$37,500 USD"
+  },
+  {
+    "id": 11,
+    "player_img": "https://i.ibb.co.com/tMYWcZL8/dasun-shanaka.jpg",
+    "player_name": "Dasun Shanaka",
+    "player_country": "Sri Lanka",
+    "playing_role": "All-Rounder",
+    "rating": 8.0,
+    "batting_style": "Right-Hand Bat",
+    "bowling_style": "Right-Arm Medium-Fast",
+    "price": "$66,100 USD"
+  },
+  {
+    "id": 12,
+    "player_img": "https://i.ibb.co.com/N23MPQ4H/nurul-hasan-sohan.jpg",
+    "player_name": "Nurul Hasan Sohan",
+    "player_country": "Bangladesh",
+    "playing_role": "Wicketkeeper-Batter",
+    "rating": 6.5,
+    "batting_style": "Right-Hand Bat",
+    "bowling_style": "N/A (Non-Bowler)",
+    "price": "$35,900 USD"
+  }
+]
