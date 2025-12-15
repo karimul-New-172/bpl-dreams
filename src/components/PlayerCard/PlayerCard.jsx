@@ -1,9 +1,20 @@
-import React from 'react';
+import React, { useState } from 'react';
 import userIcon from '../../assets/user-1.png'
 import flagImg from '../../assets/report-1.png'
+import { toast } from 'react-toastify';
 
-const PlayerCard = ({ player }) => {
-    console.log(player);
+const PlayerCard = ({ player, availableBalance, setAvailableBalance }) => {
+    const [isSelected, setIsSelected] = useState(false)
+    const handleSelected = (playerData) => {
+        const playerPrice = playerData.split('$').join('').split(',').join('').split(' USD').join('');
+        if (availableBalance < playerPrice) {
+            toast('Insufficient Balance');
+            return;
+        }
+        setIsSelected(true);
+        const remainingBalance = availableBalance - playerPrice;
+        setAvailableBalance(remainingBalance);
+    }
     return (
         <div className="card bg-base-100 shadow-sm p-4 space-y-3">
             <figure>
@@ -34,7 +45,7 @@ const PlayerCard = ({ player }) => {
                 </div>
                 <div className="card-actions justify-between items-center mt-2">
                     <p className='font-semibold'>{player.price}</p>
-                    <button className="btn">Choose Player</button>
+                    <button disabled={isSelected} onClick={() => { handleSelected(player.price) }} className="btn">{isSelected ? 'Selected' : 'Choose Player'}</button>
                 </div>
             </div>
         </div>
