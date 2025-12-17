@@ -7,10 +7,14 @@ const PlayerCard = ({ player, availableBalance, setAvailableBalance, purchasedPl
     const [isSelected, setIsSelected] = useState(false)
     const handleSelected = (playerData) => {
         const playerPrice = parseInt(playerData.price.split('$').join('').split(',').join('').split(' USD').join(''));
-        if (availableBalance < playerPrice) {
-            toast('Insufficient Balance');
+        if (purchasedPlayer.length === 6){
+            toast('Already 6 player selected');
             return;
         }
+            if (availableBalance < playerPrice) {
+                toast('Insufficient Balance');
+                return;
+            }
         setIsSelected(true);
         const remainingBalance = availableBalance - playerPrice;
         setAvailableBalance(remainingBalance);
