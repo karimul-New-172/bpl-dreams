@@ -1,9 +1,12 @@
 import React from 'react';
+import SelectedPlayer from '../SelectedPlayer/SelectedPlayer';
 
-const SelectedPlayers = () => {
+const SelectedPlayers = ({ purchasedPlayer }) => {
     return (
-        <div className='w-11/12 mx-auto'>
-            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quae sint dolores sapiente atque officiis magni distinctio ut. Aut dolorum blanditiis facilis, alias tenetur esse magni error molestias, laborum non aliquam?
+        <div className='w-11/12 mx-auto space-y-3'>
+            {
+                purchasedPlayer.map(player => <SelectedPlayer player={player}></SelectedPlayer>)
+            }
         </div>
     );
 };

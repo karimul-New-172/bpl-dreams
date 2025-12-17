@@ -3,10 +3,10 @@ import userIcon from '../../assets/user-1.png'
 import flagImg from '../../assets/report-1.png'
 import { toast } from 'react-toastify';
 
-const PlayerCard = ({ player, availableBalance, setAvailableBalance }) => {
+const PlayerCard = ({ player, availableBalance, setAvailableBalance, purchasedPlayer, setPurchasedPlayer }) => {
     const [isSelected, setIsSelected] = useState(false)
     const handleSelected = (playerData) => {
-        const playerPrice = playerData.split('$').join('').split(',').join('').split(' USD').join('');
+        const playerPrice = parseInt(playerData.price.split('$').join('').split(',').join('').split(' USD').join(''));
         if (availableBalance < playerPrice) {
             toast('Insufficient Balance');
             return;
@@ -14,6 +14,7 @@ const PlayerCard = ({ player, availableBalance, setAvailableBalance }) => {
         setIsSelected(true);
         const remainingBalance = availableBalance - playerPrice;
         setAvailableBalance(remainingBalance);
+        setPurchasedPlayer([...purchasedPlayer, playerData])
     }
     return (
         <div className="card bg-base-100 shadow-sm p-4 space-y-3">
@@ -45,7 +46,7 @@ const PlayerCard = ({ player, availableBalance, setAvailableBalance }) => {
                 </div>
                 <div className="card-actions justify-between items-center mt-2">
                     <p className='font-semibold'>{player.price}</p>
-                    <button disabled={isSelected} onClick={() => { handleSelected(player.price) }} className="btn">{isSelected ? 'Selected' : 'Choose Player'}</button>
+                    <button disabled={isSelected} onClick={() => { handleSelected(player) }} className="btn">{isSelected ? 'Selected' : 'Choose Player'}</button>
                 </div>
             </div>
         </div>

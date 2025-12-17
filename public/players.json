@@ -8,7 +8,7 @@
     "rating": 8.4,
     "batting_style": "Left-Hand Bat",
     "bowling_style": "Right-Arm Off-Break",
-    "price": "$88,500 USD"
+    "price": "$246,765 USD"
   },
   {
     "id": 2,
@@ -19,7 +19,7 @@
     "rating": 9.2,
     "batting_style": "Right-Hand Bat",
     "bowling_style": "N/A (Non-Bowler)",
-    "price": "$95,200 USD"
+    "price": "$265,446 USD"
   },
   {
     "id": 3,
@@ -30,7 +30,7 @@
     "rating": 8.9,
     "batting_style": "Left-Hand Bat",
     "bowling_style": "Right-Arm Fast",
-    "price": "$71,800 USD"
+    "price": "$200,200 USD"
   },
   {
     "id": 4,
@@ -41,7 +41,7 @@
     "rating": 8.1,
     "batting_style": "Right-Hand Bat",
     "bowling_style": "Right-Arm Off-Break",
-    "price": "$62,400 USD"
+    "price": "$173,990 USD"
   },
   {
     "id": 5,
@@ -52,7 +52,7 @@
     "rating": 7.6,
     "batting_style": "Right-Hand Bat",
     "bowling_style": "N/A (Non-Bowler)",
-    "price": "$51,300 USD"
+    "price": "$143,040 USD"
   },
   {
     "id": 6,
@@ -63,7 +63,7 @@
     "rating": 7.3,
     "batting_style": "Left-Hand Bat",
     "bowling_style": "N/A (Non-Bowler)",
-    "price": "$43,100 USD"
+    "price": "$120,094 USD"
   },
   {
     "id": 7,
@@ -74,7 +74,7 @@
     "rating": 9.0,
     "batting_style": "Left-Hand Bat",
     "bowling_style": "Left-Arm Fast-Medium",
-    "price": "$78,900 USD"
+    "price": "$219,852 USD"
   },
   {
     "id": 8,
@@ -85,7 +85,7 @@
     "rating": 6.9,
     "batting_style": "Left-Hand Bat",
     "bowling_style": "Right-Arm Medium-Fast",
-    "price": "$40,600 USD"
+    "price": "$113,101 USD"
   },
   {
     "id": 9,
@@ -96,7 +96,7 @@
     "rating": 9.4,
     "batting_style": "Right-Hand Bat",
     "bowling_style": "N/A (Non-Bowler)",
-    "price": "$84,700 USD"
+    "price": "$235,938 USD"
   },
   {
     "id": 10,
@@ -107,7 +107,7 @@
     "rating": 7.1,
     "batting_style": "Left-Hand Bat",
     "bowling_style": "N/A (Non-Bowler)",
-    "price": "$37,500 USD"
+    "price": "$104,561 USD"
   },
   {
     "id": 11,
@@ -118,7 +118,7 @@
     "rating": 8.0,
     "batting_style": "Right-Hand Bat",
     "bowling_style": "Right-Arm Medium-Fast",
-    "price": "$66,100 USD"
+    "price": "$183,939 USD"
   },
   {
     "id": 12,
@@ -129,6 +129,6 @@
     "rating": 6.5,
     "batting_style": "Right-Hand Bat",
     "bowling_style": "N/A (Non-Bowler)",
-    "price": "$35,900 USD"
+    "price": "$100,094 USD"
   }
 ]
